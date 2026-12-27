@@ -1,0 +1,28 @@
+# SurfaceGuard AI - Python packages used by DL-24ds3000094-notebook-t32026.ipynb
+# The notebook was run on Kaggle (Python 3, GPU). Versions recorded in the saved model files are pinned;
+# the others are minimum versions.
+#
+# Install:  pip install -r requirements.txt
+# (for a GPU build of PyTorch, follow https://pytorch.org/get-started/locally/ for your CUDA version)
+
+# deep learning
+torch==2.11.0
+segmentation-models-pytorch==0.6.0
+timm>=1.0
+transformers>=4.40
+
+# data, images, metrics
+numpy>=1.26
+pandas>=2.0
+opencv-python-headless>=4.8
+Pillow>=10.0
+scipy>=1.11
+scikit-learn>=1.3
+
+# plots and progress bars
+matplotlib>=3.8
+tqdm>=4.66
+
+# experiment tracking and model hub
+wandb==0.28.1
+huggingface_hub>=0.23

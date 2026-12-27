@@ -1,0 +1,10 @@
+torch
+segmentation-models-pytorch==0.6.0
+timm
+transformers
+huggingface_hub
+spaces
+gradio
+numpy
+pandas
+opencv-python-headless
